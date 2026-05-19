@@ -2,7 +2,7 @@
 authors = ["Linera"]
 language = "en"
 multilingual = false
-src = "../docs"
+src = "docs"
 description = "The Linera Manual"
 
 [output.html]
